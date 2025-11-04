@@ -1,0 +1,345 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+header {
+  width: 100%;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffff;
+  border-bottom: 1px solid #dddd;
+  padding: 10px 20px;
+}
+.nav-left {
+  display: flex;
+  align-items: center;
+}
+.nav-right {
+  display: flex;
+  align-items: center;
+}
+.nav-links a {
+  text-decoration: none;
+  color: #111111e7;
+  font-weight: 500;
+  padding: 6px 8px;
+  margin-right: 10px;
+}
+.nav-links a:hover {
+  background-color: rgb(19, 172, 83);
+}
+.search-box {
+  border: 1px solid #cccc;
+  margin-right: 10px;
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+.search-box input {
+  background: transparent;
+  border: none;
+  outline: none;
+}
+.nav-buttons {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-right: 10px;
+}
+.btn {
+  border: none;
+  border-radius: 5px;
+  padding: 7px 12px;
+  font-weight: 600;
+  cursor: pointer;
+  background: transparent;
+}
+.btn:hover {
+  background-color: rgb(211, 210, 210);
+}
+.singin {
+  background: #04aa6d;
+  color: #ffff;
+  border: none;
+  padding: 7px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.sub-navbar {
+  background-color: #282a35;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 8px 10px;
+}
+.sub-navbar a {
+  text-decoration: none;
+  color: #ffff;
+  font-weight: 500;
+}
+.sub-navbar a:hover {
+  background-color: black;
+}
+#vertical {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  border-radius: 40%;
+  padding: 0px 8px 0px 5px;
+  color: #282a35;
+}
+#vertical:hover {
+  background-color: #e0d6d6;
+}
+main {
+  display: flex;
+  height: 90vh;
+}
+#right{
+    width: 100%;
+    overflow:auto;
+}
+#left {
+  width: 220px;
+  background-color: #f1f1f1;
+  border-right: 1px solid #ccc;
+  overflow-y: auto;
+  padding-top: 10px;
+  overflow: auto;
+}
+#left h2 {
+  text-align: center;
+  margin-bottom: 10px;
+  color: #333;
+}
+#left ul {
+  padding: 10px 15px;
+  list-style: none;
+  color: #000;
+  font-size: 15px;
+}
+#left li:hover {
+  background-color: #3cca11;
+}
+
+.content {
+  padding: 20px;
+}
+
+.title {
+  font-size: 35px;
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: #333;
+}
+
+.nav-btns {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.btns {
+  background-color: #04aa6d;
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.btns:hover {
+  background-color: #059862;
+}
+
+.main-box {
+  width: 1000px;
+  background-color: #d9eee1;
+  padding: 30px;
+  border-radius: 5px;
+}
+
+.main-box h2 {
+  margin-bottom: 15px;
+}
+
+.main-box p {
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.start-btn {
+  display: inline-block;
+  background-color: #04aa6d;
+  color: white;
+  padding: 10px 25px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.start-btn:hover {
+  background-color: #059862;
+}
+.examples {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 5px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.examples h2 {
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.examples p {
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #111;
+  line-height: 1.6;
+}
+.footer {
+            background-color: #383838; 
+            color: #ffffff;
+            padding: 40px 0 20px 0;
+            font-family: Arial, sans-serif;
+            font-size: 15px;
+            text-align: center;
+        }
+
+        .footer a {
+            color: #ffffff;
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            color: #4CAF50; 
+        }
+
+        
+        .footer-nav {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding-bottom: 30px;
+            border-bottom: 1px solid #555;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-nav-logo {
+            display: flex;
+            align-items: center;
+            margin-right: 40px;
+        }
+
+        .footer-nav-logo img {
+            width: 30px; 
+            height: 30px;
+
+            margin-right: 5px;
+        }
+        
+        
+        .footer-nav-logo-text {
+            font-size: 24px;
+            font-weight: bold;
+            margin-right: 15px;
+        }
+        
+   
+        .footer-nav-links a {
+            margin: 0 15px;
+            font-weight: bold;
+            font-size: 14px;
+            text-transform: uppercase;
+        }
+
+   
+        .footer-columns {
+            display: flex;
+            justify-content: space-between;
+            max-width: 900px;
+            margin: 40px auto 30px auto;
+            text-align: left;
+            padding: 0 20px;
+        }
+
+        .column h4 {
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .column ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .column ul li {
+            margin-bottom: 8px;
+            font-size: 13px;
+        }
+       
+        .highlight {
+            color: #4CAF50 !important; 
+            font-weight: bold;
+        }
+
+
+      
+        .footer-bottom {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .social-links {
+            padding: 20px 0;
+            border-top: 1px solid #555;
+            margin-bottom: 20px;
+        }
+
+        .social-links a {
+            font-size: 20px;
+            margin: 0 10px;
+        }
+        
+        .social-links span a {
+            font-size: 13px;
+            font-weight: bold;
+            margin: 0 15px;
+            text-transform: uppercase;
+        }
+        
+        .legal-info {
+            font-size: 12px;
+            color: #ccc;
+            line-height: 1.8;
+            padding: 0 20px;
+        }
+
+        .legal-info a {
+            color: #4CAF50;
+            text-decoration: underline;
+        }
+
+        .copyright {
+            margin-top: 20px;
+            font-size: 11px;
+            color: #aaa;
+        }
+
+        .copyright a {
+            color: #4CAF50;
+        }
